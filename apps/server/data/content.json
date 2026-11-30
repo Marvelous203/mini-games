@@ -1,0 +1,1186 @@
+{
+  "draft": {
+    "version": 1,
+    "status": "published",
+    "publishedAt": "2026-11-30T00:00:00.000Z",
+    "cards": [
+      {
+        "id": "bomb",
+        "name": "Cái Đùngg!",
+        "type": "bomb",
+        "description": "Bốc trúng lá này là NỔ TUNG nếu không có lá Gỡ Bom!",
+        "effects": [
+          {
+            "kind": "draw_bomb"
+          }
+        ],
+        "rarity": "special",
+        "playableInTurn": false,
+        "playableInCounter": false,
+        "requiresTarget": false,
+        "icon": "💣",
+        "colorToken": "bomb"
+      },
+      {
+        "id": "defuse",
+        "name": "Kìm Gỡ Bom",
+        "type": "defuse",
+        "description": "Cứu bạn khỏi Cái Đùngg và cho phép nhét bom lại bất kỳ vị trí nào.",
+        "effects": [
+          {
+            "kind": "defuse_bomb"
+          }
+        ],
+        "rarity": "rare",
+        "playableInTurn": false,
+        "playableInCounter": false,
+        "requiresTarget": false,
+        "icon": "🧯",
+        "colorToken": "defuse"
+      },
+      {
+        "id": "peek",
+        "name": "Soi Kính Lúp",
+        "type": "peek",
+        "description": "Xem bí mật 3 lá trên cùng của chồng bài bốc.",
+        "effects": [
+          {
+            "kind": "peek_deck",
+            "count": 3
+          }
+        ],
+        "rarity": "common",
+        "playableInTurn": true,
+        "playableInCounter": false,
+        "requiresTarget": false,
+        "icon": "👀",
+        "colorToken": "peek"
+      },
+      {
+        "id": "shuffle",
+        "name": "Xáo Tung Chảo",
+        "type": "shuffle",
+        "description": "Xáo trộn ngẫu nhiên toàn bộ chồng bài bốc.",
+        "effects": [
+          {
+            "kind": "shuffle_deck"
+          }
+        ],
+        "rarity": "common",
+        "playableInTurn": true,
+        "playableInCounter": false,
+        "requiresTarget": false,
+        "icon": "🔀",
+        "colorToken": "shuffle"
+      },
+      {
+        "id": "skip",
+        "name": "Chuồn Lẹ",
+        "type": "skip",
+        "description": "Kết thúc lượt ngay lập tức mà không cần bốc bài.",
+        "effects": [
+          {
+            "kind": "skip_turn"
+          }
+        ],
+        "rarity": "common",
+        "playableInTurn": true,
+        "playableInCounter": false,
+        "requiresTarget": false,
+        "icon": "🏃",
+        "colorToken": "skip"
+      },
+      {
+        "id": "attack",
+        "name": "Đẩy Họa",
+        "type": "attack",
+        "description": "Không cần bốc bài, ép người kế tiếp phải đi thêm 2 lượt!",
+        "effects": [
+          {
+            "kind": "attack_next",
+            "extraTurns": 2
+          }
+        ],
+        "rarity": "uncommon",
+        "playableInTurn": true,
+        "playableInCounter": false,
+        "requiresTarget": false,
+        "icon": "⚡",
+        "colorToken": "attack"
+      },
+      {
+        "id": "favor",
+        "name": "Xin Nhẹ Một Lá",
+        "type": "favor",
+        "description": "Chọn một người chơi còn sống để lấy ngẫu nhiên 1 lá bài của họ.",
+        "effects": [
+          {
+            "kind": "steal_card"
+          }
+        ],
+        "rarity": "uncommon",
+        "playableInTurn": true,
+        "playableInCounter": false,
+        "requiresTarget": true,
+        "icon": "🤲",
+        "colorToken": "favor"
+      },
+      {
+        "id": "cancel",
+        "name": "Chặn Đứng!",
+        "type": "cancel",
+        "description": "Hủy bỏ hiệu ứng lá bài vừa được ra. Có thể dùng để hủy lại lá Chặn Đứng khác!",
+        "effects": [
+          {
+            "kind": "cancel_last"
+          }
+        ],
+        "rarity": "rare",
+        "playableInTurn": false,
+        "playableInCounter": true,
+        "requiresTarget": false,
+        "icon": "🛑",
+        "colorToken": "cancel"
+      },
+      {
+        "id": "combo_cat",
+        "name": "Thẻ Tín Dụng Mèo",
+        "type": "combo",
+        "description": "Đánh 1 cặp 2 lá giống nhau để cướp 1 lá ngẫu nhiên từ đối thủ.",
+        "effects": [
+          {
+            "kind": "combo_steal"
+          }
+        ],
+        "rarity": "common",
+        "playableInTurn": true,
+        "playableInCounter": false,
+        "requiresTarget": true,
+        "icon": "🃏",
+        "colorToken": "combo"
+      }
+    ],
+    "themes": [
+      {
+        "id": "cho-tet",
+        "name": "Chợ Tết Hỗn Loạn",
+        "description": "Pháo nổ đùng đoàng, lì xì bay tứ tung ngày cận Tết!",
+        "palette": {
+          "primary": "#e11d48",
+          "secondary": "#f59e0b",
+          "background": "#1c0d12",
+          "surface": "#2d151d",
+          "accent": "#fbbf24",
+          "danger": "#ef4444"
+        },
+        "soundPreset": "tet",
+        "cardOverrides": {
+          "bomb": {
+            "name": "Pháo Cối Đùngg!",
+            "icon": "🧨",
+            "description": "Bốc trúng là pháo nổ banh xác nếu thiếu Nước Chữa Cháy!"
+          },
+          "defuse": {
+            "name": "Xô Nước Làng",
+            "icon": "🪣",
+            "description": "Dập tắt Pháo Cối và giấu lại vào chồng bài."
+          },
+          "peek": {
+            "name": "Thầy Bói Đầu Xuân",
+            "icon": "🔮"
+          },
+          "shuffle": {
+            "name": "Đảo Mâm Ngũ Quả",
+            "icon": "🍊"
+          },
+          "skip": {
+            "name": "Trốn Rửa Chén",
+            "icon": "🛵"
+          },
+          "attack": {
+            "name": "Đẩy Lì Xì Nợ",
+            "icon": "🧧"
+          },
+          "favor": {
+            "name": "Xin Lì Xì",
+            "icon": "🙏"
+          },
+          "cancel": {
+            "name": "Miễn Tiếp!",
+            "icon": "🚫"
+          },
+          "combo_cat": {
+            "name": "Bánh Chưng Đôi",
+            "icon": "🟩"
+          }
+        }
+      },
+      {
+        "id": "bua-tiec-ma",
+        "name": "Bữa Tiệc Ma Ám",
+        "description": "Ngôi nhà ma ám với những quả bí ngô phát nổ bất ngờ.",
+        "palette": {
+          "primary": "#8b5cf6",
+          "secondary": "#10b981",
+          "background": "#0f0b1a",
+          "surface": "#1c1530",
+          "accent": "#34d399",
+          "danger": "#f43f5e"
+        },
+        "soundPreset": "spooky",
+        "cardOverrides": {
+          "bomb": {
+            "name": "Bí Ngô Nổ Tung",
+            "icon": "🎃"
+          },
+          "defuse": {
+            "name": "Bùa Hộ Mệnh",
+            "icon": "🧿"
+          },
+          "peek": {
+            "name": "Mắt Thần",
+            "icon": "👁️"
+          },
+          "shuffle": {
+            "name": "Cơn Lốc Ma",
+            "icon": "🌪️"
+          },
+          "skip": {
+            "name": "Tàng Hình",
+            "icon": "👻"
+          },
+          "attack": {
+            "name": "Lời Nguyền Kép",
+            "icon": "💀"
+          },
+          "favor": {
+            "name": "Hút Hồn",
+            "icon": "🦇"
+          },
+          "cancel": {
+            "name": "Phản Phép!",
+            "icon": "🛡️"
+          },
+          "combo_cat": {
+            "name": "Mèo Đen",
+            "icon": "🐈‍⬛"
+          }
+        }
+      }
+    ],
+    "decks": [
+      {
+        "id": "standard-deck",
+        "name": "Bộ bài Chuẩn CÁI ĐÙNGG",
+        "countsByPlayerCount": {
+          "2": {
+            "defuse": 2,
+            "peek": 3,
+            "shuffle": 3,
+            "skip": 3,
+            "attack": 3,
+            "favor": 3,
+            "cancel": 3,
+            "combo_cat": 6
+          },
+          "3": {
+            "defuse": 2,
+            "peek": 4,
+            "shuffle": 4,
+            "skip": 4,
+            "attack": 4,
+            "favor": 4,
+            "cancel": 4,
+            "combo_cat": 8
+          },
+          "4": {
+            "defuse": 2,
+            "peek": 5,
+            "shuffle": 4,
+            "skip": 4,
+            "attack": 4,
+            "favor": 4,
+            "cancel": 5,
+            "combo_cat": 10
+          },
+          "5": {
+            "defuse": 3,
+            "peek": 5,
+            "shuffle": 5,
+            "skip": 5,
+            "attack": 5,
+            "favor": 5,
+            "cancel": 5,
+            "combo_cat": 12
+          },
+          "6": {
+            "defuse": 3,
+            "peek": 6,
+            "shuffle": 5,
+            "skip": 6,
+            "attack": 6,
+            "favor": 5,
+            "cancel": 6,
+            "combo_cat": 14
+          }
+        }
+      }
+    ],
+    "ruleSets": [
+      {
+        "id": "classic",
+        "name": "Cổ điển",
+        "description": "Luật chuẩn cân bằng, dễ làm quen cho mọi nhóm bạn.",
+        "startingHandSize": 4,
+        "startingDefuseCount": 1,
+        "bombsPerPlayerOffset": -1,
+        "defaultTurnSeconds": 30,
+        "defaultCounterSeconds": 3,
+        "allowedTwists": [
+          "time_bomb",
+          "round_event",
+          "ghost_trap"
+        ],
+        "roomLimits": {
+          "minPlayers": 2,
+          "maxPlayers": 6,
+          "allowedTurnSeconds": [
+            15,
+            30,
+            60,
+            0
+          ],
+          "allowedCounterSeconds": [
+            0,
+            2,
+            3,
+            4,
+            5
+          ]
+        }
+      },
+      {
+        "id": "chaos",
+        "name": "Hỗn loạn",
+        "description": "Nhịp độ siêu nhanh 15s, bật sẵn các twist bất ngờ!",
+        "startingHandSize": 5,
+        "startingDefuseCount": 1,
+        "bombsPerPlayerOffset": 0,
+        "defaultTurnSeconds": 15,
+        "defaultCounterSeconds": 2,
+        "allowedTwists": [
+          "time_bomb",
+          "round_event",
+          "ghost_trap"
+        ],
+        "roomLimits": {
+          "minPlayers": 2,
+          "maxPlayers": 6,
+          "allowedTurnSeconds": [
+            15,
+            30,
+            60,
+            0
+          ],
+          "allowedCounterSeconds": [
+            0,
+            2,
+            3,
+            4,
+            5
+          ]
+        }
+      }
+    ]
+  },
+  "published": {
+    "version": 1,
+    "status": "published",
+    "publishedAt": "2026-11-30T00:00:00.000Z",
+    "cards": [
+      {
+        "id": "bomb",
+        "name": "Cái Đùngg!",
+        "type": "bomb",
+        "description": "Bốc trúng lá này là NỔ TUNG nếu không có lá Gỡ Bom!",
+        "effects": [
+          {
+            "kind": "draw_bomb"
+          }
+        ],
+        "rarity": "special",
+        "playableInTurn": false,
+        "playableInCounter": false,
+        "requiresTarget": false,
+        "icon": "💣",
+        "colorToken": "bomb"
+      },
+      {
+        "id": "defuse",
+        "name": "Kìm Gỡ Bom",
+        "type": "defuse",
+        "description": "Cứu bạn khỏi Cái Đùngg và cho phép nhét bom lại bất kỳ vị trí nào.",
+        "effects": [
+          {
+            "kind": "defuse_bomb"
+          }
+        ],
+        "rarity": "rare",
+        "playableInTurn": false,
+        "playableInCounter": false,
+        "requiresTarget": false,
+        "icon": "🧯",
+        "colorToken": "defuse"
+      },
+      {
+        "id": "peek",
+        "name": "Soi Kính Lúp",
+        "type": "peek",
+        "description": "Xem bí mật 3 lá trên cùng của chồng bài bốc.",
+        "effects": [
+          {
+            "kind": "peek_deck",
+            "count": 3
+          }
+        ],
+        "rarity": "common",
+        "playableInTurn": true,
+        "playableInCounter": false,
+        "requiresTarget": false,
+        "icon": "👀",
+        "colorToken": "peek"
+      },
+      {
+        "id": "shuffle",
+        "name": "Xáo Tung Chảo",
+        "type": "shuffle",
+        "description": "Xáo trộn ngẫu nhiên toàn bộ chồng bài bốc.",
+        "effects": [
+          {
+            "kind": "shuffle_deck"
+          }
+        ],
+        "rarity": "common",
+        "playableInTurn": true,
+        "playableInCounter": false,
+        "requiresTarget": false,
+        "icon": "🔀",
+        "colorToken": "shuffle"
+      },
+      {
+        "id": "skip",
+        "name": "Chuồn Lẹ",
+        "type": "skip",
+        "description": "Kết thúc lượt ngay lập tức mà không cần bốc bài.",
+        "effects": [
+          {
+            "kind": "skip_turn"
+          }
+        ],
+        "rarity": "common",
+        "playableInTurn": true,
+        "playableInCounter": false,
+        "requiresTarget": false,
+        "icon": "🏃",
+        "colorToken": "skip"
+      },
+      {
+        "id": "attack",
+        "name": "Đẩy Họa",
+        "type": "attack",
+        "description": "Không cần bốc bài, ép người kế tiếp phải đi thêm 2 lượt!",
+        "effects": [
+          {
+            "kind": "attack_next",
+            "extraTurns": 2
+          }
+        ],
+        "rarity": "uncommon",
+        "playableInTurn": true,
+        "playableInCounter": false,
+        "requiresTarget": false,
+        "icon": "⚡",
+        "colorToken": "attack"
+      },
+      {
+        "id": "favor",
+        "name": "Xin Nhẹ Một Lá",
+        "type": "favor",
+        "description": "Chọn một người chơi còn sống để lấy ngẫu nhiên 1 lá bài của họ.",
+        "effects": [
+          {
+            "kind": "steal_card"
+          }
+        ],
+        "rarity": "uncommon",
+        "playableInTurn": true,
+        "playableInCounter": false,
+        "requiresTarget": true,
+        "icon": "🤲",
+        "colorToken": "favor"
+      },
+      {
+        "id": "cancel",
+        "name": "Chặn Đứng!",
+        "type": "cancel",
+        "description": "Hủy bỏ hiệu ứng lá bài vừa được ra. Có thể dùng để hủy lại lá Chặn Đứng khác!",
+        "effects": [
+          {
+            "kind": "cancel_last"
+          }
+        ],
+        "rarity": "rare",
+        "playableInTurn": false,
+        "playableInCounter": true,
+        "requiresTarget": false,
+        "icon": "🛑",
+        "colorToken": "cancel"
+      },
+      {
+        "id": "combo_cat",
+        "name": "Thẻ Tín Dụng Mèo",
+        "type": "combo",
+        "description": "Đánh 1 cặp 2 lá giống nhau để cướp 1 lá ngẫu nhiên từ đối thủ.",
+        "effects": [
+          {
+            "kind": "combo_steal"
+          }
+        ],
+        "rarity": "common",
+        "playableInTurn": true,
+        "playableInCounter": false,
+        "requiresTarget": true,
+        "icon": "🃏",
+        "colorToken": "combo"
+      }
+    ],
+    "themes": [
+      {
+        "id": "cho-tet",
+        "name": "Chợ Tết Hỗn Loạn",
+        "description": "Pháo nổ đùng đoàng, lì xì bay tứ tung ngày cận Tết!",
+        "palette": {
+          "primary": "#e11d48",
+          "secondary": "#f59e0b",
+          "background": "#1c0d12",
+          "surface": "#2d151d",
+          "accent": "#fbbf24",
+          "danger": "#ef4444"
+        },
+        "soundPreset": "tet",
+        "cardOverrides": {
+          "bomb": {
+            "name": "Pháo Cối Đùngg!",
+            "icon": "🧨",
+            "description": "Bốc trúng là pháo nổ banh xác nếu thiếu Nước Chữa Cháy!"
+          },
+          "defuse": {
+            "name": "Xô Nước Làng",
+            "icon": "🪣",
+            "description": "Dập tắt Pháo Cối và giấu lại vào chồng bài."
+          },
+          "peek": {
+            "name": "Thầy Bói Đầu Xuân",
+            "icon": "🔮"
+          },
+          "shuffle": {
+            "name": "Đảo Mâm Ngũ Quả",
+            "icon": "🍊"
+          },
+          "skip": {
+            "name": "Trốn Rửa Chén",
+            "icon": "🛵"
+          },
+          "attack": {
+            "name": "Đẩy Lì Xì Nợ",
+            "icon": "🧧"
+          },
+          "favor": {
+            "name": "Xin Lì Xì",
+            "icon": "🙏"
+          },
+          "cancel": {
+            "name": "Miễn Tiếp!",
+            "icon": "🚫"
+          },
+          "combo_cat": {
+            "name": "Bánh Chưng Đôi",
+            "icon": "🟩"
+          }
+        }
+      },
+      {
+        "id": "bua-tiec-ma",
+        "name": "Bữa Tiệc Ma Ám",
+        "description": "Ngôi nhà ma ám với những quả bí ngô phát nổ bất ngờ.",
+        "palette": {
+          "primary": "#8b5cf6",
+          "secondary": "#10b981",
+          "background": "#0f0b1a",
+          "surface": "#1c1530",
+          "accent": "#34d399",
+          "danger": "#f43f5e"
+        },
+        "soundPreset": "spooky",
+        "cardOverrides": {
+          "bomb": {
+            "name": "Bí Ngô Nổ Tung",
+            "icon": "🎃"
+          },
+          "defuse": {
+            "name": "Bùa Hộ Mệnh",
+            "icon": "🧿"
+          },
+          "peek": {
+            "name": "Mắt Thần",
+            "icon": "👁️"
+          },
+          "shuffle": {
+            "name": "Cơn Lốc Ma",
+            "icon": "🌪️"
+          },
+          "skip": {
+            "name": "Tàng Hình",
+            "icon": "👻"
+          },
+          "attack": {
+            "name": "Lời Nguyền Kép",
+            "icon": "💀"
+          },
+          "favor": {
+            "name": "Hút Hồn",
+            "icon": "🦇"
+          },
+          "cancel": {
+            "name": "Phản Phép!",
+            "icon": "🛡️"
+          },
+          "combo_cat": {
+            "name": "Mèo Đen",
+            "icon": "🐈‍⬛"
+          }
+        }
+      }
+    ],
+    "decks": [
+      {
+        "id": "standard-deck",
+        "name": "Bộ bài Chuẩn CÁI ĐÙNGG",
+        "countsByPlayerCount": {
+          "2": {
+            "defuse": 2,
+            "peek": 3,
+            "shuffle": 3,
+            "skip": 3,
+            "attack": 3,
+            "favor": 3,
+            "cancel": 3,
+            "combo_cat": 6
+          },
+          "3": {
+            "defuse": 2,
+            "peek": 4,
+            "shuffle": 4,
+            "skip": 4,
+            "attack": 4,
+            "favor": 4,
+            "cancel": 4,
+            "combo_cat": 8
+          },
+          "4": {
+            "defuse": 2,
+            "peek": 5,
+            "shuffle": 4,
+            "skip": 4,
+            "attack": 4,
+            "favor": 4,
+            "cancel": 5,
+            "combo_cat": 10
+          },
+          "5": {
+            "defuse": 3,
+            "peek": 5,
+            "shuffle": 5,
+            "skip": 5,
+            "attack": 5,
+            "favor": 5,
+            "cancel": 5,
+            "combo_cat": 12
+          },
+          "6": {
+            "defuse": 3,
+            "peek": 6,
+            "shuffle": 5,
+            "skip": 6,
+            "attack": 6,
+            "favor": 5,
+            "cancel": 6,
+            "combo_cat": 14
+          }
+        }
+      }
+    ],
+    "ruleSets": [
+      {
+        "id": "classic",
+        "name": "Cổ điển",
+        "description": "Luật chuẩn cân bằng, dễ làm quen cho mọi nhóm bạn.",
+        "startingHandSize": 4,
+        "startingDefuseCount": 1,
+        "bombsPerPlayerOffset": -1,
+        "defaultTurnSeconds": 30,
+        "defaultCounterSeconds": 3,
+        "allowedTwists": [
+          "time_bomb",
+          "round_event",
+          "ghost_trap"
+        ],
+        "roomLimits": {
+          "minPlayers": 2,
+          "maxPlayers": 6,
+          "allowedTurnSeconds": [
+            15,
+            30,
+            60,
+            0
+          ],
+          "allowedCounterSeconds": [
+            0,
+            2,
+            3,
+            4,
+            5
+          ]
+        }
+      },
+      {
+        "id": "chaos",
+        "name": "Hỗn loạn",
+        "description": "Nhịp độ siêu nhanh 15s, bật sẵn các twist bất ngờ!",
+        "startingHandSize": 5,
+        "startingDefuseCount": 1,
+        "bombsPerPlayerOffset": 0,
+        "defaultTurnSeconds": 15,
+        "defaultCounterSeconds": 2,
+        "allowedTwists": [
+          "time_bomb",
+          "round_event",
+          "ghost_trap"
+        ],
+        "roomLimits": {
+          "minPlayers": 2,
+          "maxPlayers": 6,
+          "allowedTurnSeconds": [
+            15,
+            30,
+            60,
+            0
+          ],
+          "allowedCounterSeconds": [
+            0,
+            2,
+            3,
+            4,
+            5
+          ]
+        }
+      }
+    ]
+  },
+  "history": [
+    {
+      "version": 1,
+      "status": "published",
+      "publishedAt": "2026-11-30T00:00:00.000Z",
+      "cards": [
+        {
+          "id": "bomb",
+          "name": "Cái Đùngg!",
+          "type": "bomb",
+          "description": "Bốc trúng lá này là NỔ TUNG nếu không có lá Gỡ Bom!",
+          "effects": [
+            {
+              "kind": "draw_bomb"
+            }
+          ],
+          "rarity": "special",
+          "playableInTurn": false,
+          "playableInCounter": false,
+          "requiresTarget": false,
+          "icon": "💣",
+          "colorToken": "bomb"
+        },
+        {
+          "id": "defuse",
+          "name": "Kìm Gỡ Bom",
+          "type": "defuse",
+          "description": "Cứu bạn khỏi Cái Đùngg và cho phép nhét bom lại bất kỳ vị trí nào.",
+          "effects": [
+            {
+              "kind": "defuse_bomb"
+            }
+          ],
+          "rarity": "rare",
+          "playableInTurn": false,
+          "playableInCounter": false,
+          "requiresTarget": false,
+          "icon": "🧯",
+          "colorToken": "defuse"
+        },
+        {
+          "id": "peek",
+          "name": "Soi Kính Lúp",
+          "type": "peek",
+          "description": "Xem bí mật 3 lá trên cùng của chồng bài bốc.",
+          "effects": [
+            {
+              "kind": "peek_deck",
+              "count": 3
+            }
+          ],
+          "rarity": "common",
+          "playableInTurn": true,
+          "playableInCounter": false,
+          "requiresTarget": false,
+          "icon": "👀",
+          "colorToken": "peek"
+        },
+        {
+          "id": "shuffle",
+          "name": "Xáo Tung Chảo",
+          "type": "shuffle",
+          "description": "Xáo trộn ngẫu nhiên toàn bộ chồng bài bốc.",
+          "effects": [
+            {
+              "kind": "shuffle_deck"
+            }
+          ],
+          "rarity": "common",
+          "playableInTurn": true,
+          "playableInCounter": false,
+          "requiresTarget": false,
+          "icon": "🔀",
+          "colorToken": "shuffle"
+        },
+        {
+          "id": "skip",
+          "name": "Chuồn Lẹ",
+          "type": "skip",
+          "description": "Kết thúc lượt ngay lập tức mà không cần bốc bài.",
+          "effects": [
+            {
+              "kind": "skip_turn"
+            }
+          ],
+          "rarity": "common",
+          "playableInTurn": true,
+          "playableInCounter": false,
+          "requiresTarget": false,
+          "icon": "🏃",
+          "colorToken": "skip"
+        },
+        {
+          "id": "attack",
+          "name": "Đẩy Họa",
+          "type": "attack",
+          "description": "Không cần bốc bài, ép người kế tiếp phải đi thêm 2 lượt!",
+          "effects": [
+            {
+              "kind": "attack_next",
+              "extraTurns": 2
+            }
+          ],
+          "rarity": "uncommon",
+          "playableInTurn": true,
+          "playableInCounter": false,
+          "requiresTarget": false,
+          "icon": "⚡",
+          "colorToken": "attack"
+        },
+        {
+          "id": "favor",
+          "name": "Xin Nhẹ Một Lá",
+          "type": "favor",
+          "description": "Chọn một người chơi còn sống để lấy ngẫu nhiên 1 lá bài của họ.",
+          "effects": [
+            {
+              "kind": "steal_card"
+            }
+          ],
+          "rarity": "uncommon",
+          "playableInTurn": true,
+          "playableInCounter": false,
+          "requiresTarget": true,
+          "icon": "🤲",
+          "colorToken": "favor"
+        },
+        {
+          "id": "cancel",
+          "name": "Chặn Đứng!",
+          "type": "cancel",
+          "description": "Hủy bỏ hiệu ứng lá bài vừa được ra. Có thể dùng để hủy lại lá Chặn Đứng khác!",
+          "effects": [
+            {
+              "kind": "cancel_last"
+            }
+          ],
+          "rarity": "rare",
+          "playableInTurn": false,
+          "playableInCounter": true,
+          "requiresTarget": false,
+          "icon": "🛑",
+          "colorToken": "cancel"
+        },
+        {
+          "id": "combo_cat",
+          "name": "Thẻ Tín Dụng Mèo",
+          "type": "combo",
+          "description": "Đánh 1 cặp 2 lá giống nhau để cướp 1 lá ngẫu nhiên từ đối thủ.",
+          "effects": [
+            {
+              "kind": "combo_steal"
+            }
+          ],
+          "rarity": "common",
+          "playableInTurn": true,
+          "playableInCounter": false,
+          "requiresTarget": true,
+          "icon": "🃏",
+          "colorToken": "combo"
+        }
+      ],
+      "themes": [
+        {
+          "id": "cho-tet",
+          "name": "Chợ Tết Hỗn Loạn",
+          "description": "Pháo nổ đùng đoàng, lì xì bay tứ tung ngày cận Tết!",
+          "palette": {
+            "primary": "#e11d48",
+            "secondary": "#f59e0b",
+            "background": "#1c0d12",
+            "surface": "#2d151d",
+            "accent": "#fbbf24",
+            "danger": "#ef4444"
+          },
+          "soundPreset": "tet",
+          "cardOverrides": {
+            "bomb": {
+              "name": "Pháo Cối Đùngg!",
+              "icon": "🧨",
+              "description": "Bốc trúng là pháo nổ banh xác nếu thiếu Nước Chữa Cháy!"
+            },
+            "defuse": {
+              "name": "Xô Nước Làng",
+              "icon": "🪣",
+              "description": "Dập tắt Pháo Cối và giấu lại vào chồng bài."
+            },
+            "peek": {
+              "name": "Thầy Bói Đầu Xuân",
+              "icon": "🔮"
+            },
+            "shuffle": {
+              "name": "Đảo Mâm Ngũ Quả",
+              "icon": "🍊"
+            },
+            "skip": {
+              "name": "Trốn Rửa Chén",
+              "icon": "🛵"
+            },
+            "attack": {
+              "name": "Đẩy Lì Xì Nợ",
+              "icon": "🧧"
+            },
+            "favor": {
+              "name": "Xin Lì Xì",
+              "icon": "🙏"
+            },
+            "cancel": {
+              "name": "Miễn Tiếp!",
+              "icon": "🚫"
+            },
+            "combo_cat": {
+              "name": "Bánh Chưng Đôi",
+              "icon": "🟩"
+            }
+          }
+        },
+        {
+          "id": "bua-tiec-ma",
+          "name": "Bữa Tiệc Ma Ám",
+          "description": "Ngôi nhà ma ám với những quả bí ngô phát nổ bất ngờ.",
+          "palette": {
+            "primary": "#8b5cf6",
+            "secondary": "#10b981",
+            "background": "#0f0b1a",
+            "surface": "#1c1530",
+            "accent": "#34d399",
+            "danger": "#f43f5e"
+          },
+          "soundPreset": "spooky",
+          "cardOverrides": {
+            "bomb": {
+              "name": "Bí Ngô Nổ Tung",
+              "icon": "🎃"
+            },
+            "defuse": {
+              "name": "Bùa Hộ Mệnh",
+              "icon": "🧿"
+            },
+            "peek": {
+              "name": "Mắt Thần",
+              "icon": "👁️"
+            },
+            "shuffle": {
+              "name": "Cơn Lốc Ma",
+              "icon": "🌪️"
+            },
+            "skip": {
+              "name": "Tàng Hình",
+              "icon": "👻"
+            },
+            "attack": {
+              "name": "Lời Nguyền Kép",
+              "icon": "💀"
+            },
+            "favor": {
+              "name": "Hút Hồn",
+              "icon": "🦇"
+            },
+            "cancel": {
+              "name": "Phản Phép!",
+              "icon": "🛡️"
+            },
+            "combo_cat": {
+              "name": "Mèo Đen",
+              "icon": "🐈‍⬛"
+            }
+          }
+        }
+      ],
+      "decks": [
+        {
+          "id": "standard-deck",
+          "name": "Bộ bài Chuẩn CÁI ĐÙNGG",
+          "countsByPlayerCount": {
+            "2": {
+              "defuse": 2,
+              "peek": 3,
+              "shuffle": 3,
+              "skip": 3,
+              "attack": 3,
+              "favor": 3,
+              "cancel": 3,
+              "combo_cat": 6
+            },
+            "3": {
+              "defuse": 2,
+              "peek": 4,
+              "shuffle": 4,
+              "skip": 4,
+              "attack": 4,
+              "favor": 4,
+              "cancel": 4,
+              "combo_cat": 8
+            },
+            "4": {
+              "defuse": 2,
+              "peek": 5,
+              "shuffle": 4,
+              "skip": 4,
+              "attack": 4,
+              "favor": 4,
+              "cancel": 5,
+              "combo_cat": 10
+            },
+            "5": {
+              "defuse": 3,
+              "peek": 5,
+              "shuffle": 5,
+              "skip": 5,
+              "attack": 5,
+              "favor": 5,
+              "cancel": 5,
+              "combo_cat": 12
+            },
+            "6": {
+              "defuse": 3,
+              "peek": 6,
+              "shuffle": 5,
+              "skip": 6,
+              "attack": 6,
+              "favor": 5,
+              "cancel": 6,
+              "combo_cat": 14
+            }
+          }
+        }
+      ],
+      "ruleSets": [
+        {
+          "id": "classic",
+          "name": "Cổ điển",
+          "description": "Luật chuẩn cân bằng, dễ làm quen cho mọi nhóm bạn.",
+          "startingHandSize": 4,
+          "startingDefuseCount": 1,
+          "bombsPerPlayerOffset": -1,
+          "defaultTurnSeconds": 30,
+          "defaultCounterSeconds": 3,
+          "allowedTwists": [
+            "time_bomb",
+            "round_event",
+            "ghost_trap"
+          ],
+          "roomLimits": {
+            "minPlayers": 2,
+            "maxPlayers": 6,
+            "allowedTurnSeconds": [
+              15,
+              30,
+              60,
+              0
+            ],
+            "allowedCounterSeconds": [
+              0,
+              2,
+              3,
+              4,
+              5
+            ]
+          }
+        },
+        {
+          "id": "chaos",
+          "name": "Hỗn loạn",
+          "description": "Nhịp độ siêu nhanh 15s, bật sẵn các twist bất ngờ!",
+          "startingHandSize": 5,
+          "startingDefuseCount": 1,
+          "bombsPerPlayerOffset": 0,
+          "defaultTurnSeconds": 15,
+          "defaultCounterSeconds": 2,
+          "allowedTwists": [
+            "time_bomb",
+            "round_event",
+            "ghost_trap"
+          ],
+          "roomLimits": {
+            "minPlayers": 2,
+            "maxPlayers": 6,
+            "allowedTurnSeconds": [
+              15,
+              30,
+              60,
+              0
+            ],
+            "allowedCounterSeconds": [
+              0,
+              2,
+              3,
+              4,
+              5
+            ]
+          }
+        }
+      ]
+    }
+  ]
+}
