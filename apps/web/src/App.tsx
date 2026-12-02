@@ -7,6 +7,7 @@ import {
 import { LobbyPage } from './pages/LobbyPage';
 import { RoomPage } from './pages/RoomPage';
 import { AdminPage } from './pages/AdminPage';
+import { apiUrl } from './utils/api';
 
 type RouteView =
   | { kind: 'lobby'; initialRoom?: string }
@@ -35,7 +36,7 @@ export function App() {
   );
 
   useEffect(() => {
-    fetch('/api/content/published')
+    fetch(apiUrl('/api/content/published'))
       .then((r) => (r.ok ? r.json() : null))
       .then((data: ContentBundle | null) => {
         if (data?.cards) setBundle(data);

@@ -13,6 +13,7 @@ import {
   Sparkles,
 } from 'lucide-react';
 import { CardView } from '../components/CardView';
+import { apiUrl } from '../utils/api';
 
 interface AdminPageProps {
   onBack: () => void;
@@ -41,7 +42,7 @@ export function AdminPage({ onBack, onPublished }: AdminPageProps) {
   const [simResult, setSimResult] = useState<SimulationSummary | null>(null);
 
   async function loadContent(tok: string) {
-    const res = await fetch('/api/admin/content', {
+    const res = await fetch(apiUrl('/api/admin/content'), {
       headers: { 'x-admin-token': tok },
     });
     if (res.status === 401) {
@@ -61,7 +62,7 @@ export function AdminPage({ onBack, onPublished }: AdminPageProps) {
   async function handleLogin(e: React.FormEvent) {
     e.preventDefault();
     setLoginError(null);
-    const res = await fetch('/api/admin/login', {
+    const res = await fetch(apiUrl('/api/admin/login'), {
       method: 'POST',
       headers: { 'Content-Type': 'application/json' },
       body: JSON.stringify({ password }),
@@ -135,7 +136,7 @@ export function AdminPage({ onBack, onPublished }: AdminPageProps) {
   async function saveDraft() {
     setErrors([]);
     setStatusMsg(null);
-    const res = await fetch('/api/admin/content/draft', {
+    const res = await fetch(apiUrl('/api/admin/content/draft'), {
       method: 'PUT',
       headers: {
         'Content-Type': 'application/json',
@@ -155,7 +156,7 @@ export function AdminPage({ onBack, onPublished }: AdminPageProps) {
   async function publishDraft() {
     setErrors([]);
     setStatusMsg(null);
-    const res = await fetch('/api/admin/content/publish', {
+    const res = await fetch(apiUrl('/api/admin/content/publish'), {
       method: 'POST',
       headers: { 'x-admin-token': token },
     });
@@ -172,7 +173,7 @@ export function AdminPage({ onBack, onPublished }: AdminPageProps) {
 
   async function runSimulation() {
     setSimResult(null);
-    const res = await fetch('/api/admin/simulate', {
+    const res = await fetch(apiUrl('/api/admin/simulate'), {
       method: 'POST',
       headers: {
         'Content-Type': 'application/json',
@@ -206,7 +207,7 @@ export function AdminPage({ onBack, onPublished }: AdminPageProps) {
   }
 
   async function rollback(ver: number) {
-    const res = await fetch(`/api/admin/content/rollback/${ver}`, {
+    const res = await fetch(apiUrl(`/api/admin/content/rollback/${ver}`), {
       method: 'POST',
       headers: { 'x-admin-token': token },
     });

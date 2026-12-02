@@ -5,6 +5,7 @@ import {
   type RoomConfig,
 } from '@cbg/schema';
 import { Bomb, Crown, Gamepad2, Settings, Sparkles, Users } from 'lucide-react';
+import { apiUrl } from '../utils/api';
 
 interface LobbyPageProps {
   bundle: ContentBundle;
@@ -60,7 +61,7 @@ export function LobbyPage({
     setError(null);
     setCreating(true);
     try {
-      const res = await fetch('/api/rooms', {
+      const res = await fetch(apiUrl('/api/rooms'), {
         method: 'POST',
         headers: { 'Content-Type': 'application/json' },
         body: JSON.stringify(config),

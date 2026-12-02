@@ -35,6 +35,7 @@ import { useEventQueue } from '../hooks/useEventQueue';
 import { resolveCardPresentation } from '../utils/theme';
 import { sound } from '../utils/sound';
 import { haptics } from '../utils/haptics';
+import { wsUrl } from '../utils/api';
 
 interface LobbyPlayer {
   id: string;
@@ -171,9 +172,7 @@ export function RoomPage({
   }, []);
 
   useEffect(() => {
-    const proto = window.location.protocol === 'https:' ? 'wss:' : 'ws:';
-    const wsUrl = `${proto}//${window.location.host}/ws`;
-    const ws = new WebSocket(wsUrl);
+    const ws = new WebSocket(wsUrl());
     wsRef.current = ws;
 
     ws.onopen = () => {
